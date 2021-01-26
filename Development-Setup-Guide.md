@@ -1,12 +1,12 @@
 # Development Setup Guide
 
 ## Table of Contents
-* [Server](server)
-    * [Prerequisites](prerequisites)
-    * [Running the Server](running-the-server)
-    * [Running Unit Tests](running-unit-tests)
-* [Webapp](webapp)
-    * [Prerequisites](prerequisites2)
+* [Server](#server)
+    * [Prerequisites](#prerequisites)
+    * [Running the Server](#running-the-server)
+    * [Running Unit Tests](#running-unit-tests)
+* [Webapp](#webapp)
+    * [Prerequisites](#prerequisites-1)
 
 
 ## Server
