@@ -26,6 +26,12 @@
 1. Press `Ctrl + c` to kill the web server
 
 ## Learning Server ##
+
+### Framework ###
 The server component is built using the [Scala - Play Framework](https://www.playframework.com/). A good starting point would be to play around with their Play Framework [tutorials](https://www.playframework.com/documentation/2.8.x/Introduction). You don't need a good grasp of every concept. I would just focus on _Controllers_. In my opinion, the best way to learn is by just going in and picking up a story.
 
-As a side note, Scala has a steep learning curve, but is a very powerful language when understood. Here are some Scala [tutorials](https://www.tutorialspoint.com/scala/index.htm) that can help you get a good grasp of the language 
+### Actors ###
+Another important feature of the server component are actors. Basically, they provide a lot of useful benefits for our application (ie scaling, reducing problem complexity, and high reliability). Check out this quick [tutorial](https://www.scala-lang.org/old/node/242) on actors. 
+
+### Scala ###
+Scala has a steep learning curve, but is a very powerful language when understood. Here are some Scala [tutorials](https://www.tutorialspoint.com/scala/index.htm) to get you started.
