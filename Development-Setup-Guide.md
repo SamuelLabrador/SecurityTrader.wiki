@@ -44,3 +44,8 @@
 1. Run the command `npm install`
 1. Run the command `ng serve`
     * Open this [link](http://localhost:4200) in a web browser
+
+### Running Unit Tests ###
+1. Open a terminal in the root project
+1. Change directory to _SecurityTrader/Webapp/StubGeneration/_
+1. Run the command  `ng test`
