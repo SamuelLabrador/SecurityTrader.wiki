@@ -2,6 +2,7 @@
 * [Prerequisites](#prerequisites)
 * [Running the Webapp](#running-the-webapp)
 * [Running Unit Tests](#running-unit-tests)
+* [Learning Angular](#learning-angular)
 
 ## Prerequisites ##
 * [NodeJs LTS](https://nodejs.org/en/)
@@ -20,3 +21,7 @@
 1. Open a terminal in the root project
 1. Change directory to _SecurityTrader/Webapp/StubGeneration/_
 1. Run the command  `ng test`
+
+## Learning Angular ##
+
+Stack Overflow and Angular [Tutorials](https://angular.io/tutorial). Framework is pretty consistent and we don't have any custom implementations. 
