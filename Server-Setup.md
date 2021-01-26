@@ -1,14 +1,14 @@
-# Contents #
+## Contents ##
 * [Prerequisites](#prerequisites)
 * [Running the Server](#running-the-server)
 * [Running Unit Tests](#running-unit-tests)
 
-# Prerequisites #
+## Prerequisites ##
 * [OpenJDK 8](https://openjdk.java.net/install/)
 * [SBT v1.4.6](https://www.scala-sbt.org/download.html)
 * [Intellij - Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 
-# Running The Server #
+## Running The Server ##
 1. Open a terminal in the root project
 1. Change directory to _SecurityTrader/Server_
 1. Type the command `sbt run`
@@ -16,7 +16,7 @@
     * The link takes you to the API Documentation, provided by the server.
 1. Press `Enter` to kill the server
 
-# Running Unit Tests #
+## Running Unit Tests ##
 1. Open a terminal in the root project
 1. Change directory to _SecurityTrader/Server_
 1. Type the command `sbt test`
