@@ -2,6 +2,7 @@
 * [Prerequisites](#prerequisites)
 * [Running the Server](#running-the-server)
 * [Running Unit Tests](#running-unit-tests)
+* [Learning Server](#learning-server)
 
 ## Prerequisites ##
 * [OpenJDK 8](https://openjdk.java.net/install/)
@@ -23,3 +24,8 @@
     * The unit tests will execute
     * If you want to run a specific test: `sbt "testOnly *SpecifcTest"`
 1. Press `Ctrl + c` to kill the web server
+
+## Learning Server ##
+The server component is built using the [Scala - Play Framework](https://www.playframework.com/). A good starting point would be to play around with their Play Framework [tutorials](https://www.playframework.com/documentation/2.8.x/Introduction). You don't need a good grasp of every concept. I would just focus on _Controllers_. In my opinion, the best way to learn is by just going in and picking up a story.
+
+As a side note, Scala has a steep learning curve, but is a very powerful language when understood. Here are some Scala [tutorials](https://www.tutorialspoint.com/scala/index.htm) that can help you get a good grasp of the language 
