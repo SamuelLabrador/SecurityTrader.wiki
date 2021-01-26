@@ -1,1 +1,1 @@
-https://boardgamegeek.com/boardgame/256956/exchange
+Security Trader, the online game.
