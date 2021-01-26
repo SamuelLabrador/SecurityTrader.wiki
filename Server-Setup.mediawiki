@@ -1,3 +1,5 @@
+# Server Setup
+
 ## Table of Contents
 * [Server](#server)
     * [Prerequisites](#prerequisites)
