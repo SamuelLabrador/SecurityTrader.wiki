@@ -5,6 +5,7 @@
 
 ## Prerequisites ##
 * [NodeJs LTS](https://nodejs.org/en/)
+    * After Node is installed, run the command `npm install -g @angular/cli`
 
 ## Running the Webapp ##
 1. Open a terminal in the root project
