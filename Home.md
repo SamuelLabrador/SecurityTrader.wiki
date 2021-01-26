@@ -1,1 +1,1 @@
-Security Trader, the online game.
+Security Trader, the online game. Loosely modeled after the game, [Exchange](https://boardgamegeek.com/boardgame/256956/exchange).
