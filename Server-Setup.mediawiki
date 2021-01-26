@@ -1,18 +1,13 @@
-# Server Setup
+* [Prerequisites](#prerequisites)
+* [Running the Server](#running-the-server)
+* [Running Unit Tests](#running-unit-tests)
 
-## Table of Contents
-* [Server](#server)
-    * [Prerequisites](#prerequisites)
-    * [Running the Server](#running-the-server)
-    * [Running Unit Tests](#running-unit-tests)
-
-## Server
-### Prerequisites
+### Prerequisites ###
 * [OpenJDK 8](https://openjdk.java.net/install/)
 * [SBT v1.4.6](https://www.scala-sbt.org/download.html)
 * [Intellij - Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 
-### Running The Server
+### Running The Server ###
 1. Open a terminal in the root project
 1. Change directory to _SecurityTrader/Server_
 1. Type the command `sbt run`
@@ -27,4 +22,3 @@
     * The unit tests will execute
     * If you want to run a specific test: `sbt "testOnly *SpecifcTest"`
 1. Press `Ctrl + c` to kill the web server
-
