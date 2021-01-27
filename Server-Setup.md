@@ -5,7 +5,7 @@
 * [Learning Server](#learning-server)
 
 ## Prerequisites ##
-* [OpenJDK 8](https://openjdk.java.net/install/)
+* [OpenJDK 8](https://openjdk.java.net/install/) JDK, not JRE!
 * [SBT v1.4.6](https://www.scala-sbt.org/download.html)
 * [Intellij - Community Edition](https://www.jetbrains.com/idea/download/#section=windows)
 
