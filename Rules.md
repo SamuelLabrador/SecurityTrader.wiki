@@ -1,4 +1,14 @@
 ## Table of Contents ##
+* [Initialization](initialization)
+* [Game Play](game-play)
+  * [Phase 1](phase-1)
+  * [Phase 2](phase-2)
+  * [Phase 3](phase-3)
+  * [Additional Computations](additional-computations)
+  * [Buy & Sell Securities](buy--sell-securities)
+  * [Choose a lobbyist](choose-a-lobbyist)
+* [End Game](end-game)
+* [Game Logic Graph](game-logic-graph)
 
 ## Initialization ##
 - Players are randomly given a predefined amount of securities ($TSLA, $AMC, and $GME) and cash.
