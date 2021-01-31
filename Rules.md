@@ -15,27 +15,27 @@ There are 5 total rounds in Security Trader. Each round consists of 3 phases of 
 
 ### Phase 2 ###
 1. Players decide how many securities (security chosen in phase 1) to sell or buy. (18 possible inputs from each player.)
-  * Note: If a player doesn't have any securities (ie 0 shares of $AMC), they cannot sell it.
+    * Note: If a player doesn't have any securities (ie 0 shares of $AMC), they cannot sell it.
 1. Once they choose to how many securities to buy or sell, they must wait for other player to do the same (if any)
 1. Once all players have chosen how many securities to buy or sell, their option to BUY or SELL is revealed to everyone.
-  * Note: The amount of securities that they're buying or selling are NOT revealed yet.
+    * Note: The amount of securities that they're buying or selling are NOT revealed yet.
 
 ### Phase 3 ###
 1. Players decide if they want to increase or decrease the price of a particular security. (6 possible inputs from each player)
-  * If a player is the lobbyist, they can perform this action one more time (In other words, casting 2 votes).
-  * This lobbyist effect only occurs on turns 2-4
+    * If a player is the lobbyist, they can perform this action one more time (In other words, casting 2 votes).
+    * This lobbyist effect only occurs on turns 2-4
 1. Once they choose to increase or decrease the price of a security, they must wait for other players to do the same.
 1. Once all players have chosen to increase or decrease the price of a security, their choice is revealed to everyone. 
 
 ### Additional Computations ###
-* The game has a wild card factor that could randomly affect the price of a security. This effect is only applied on turns 1-4. 
-* Calculation of a securities price based on input from Phase 3 and the wild card factor.
+  * The game has a wild card factor that could randomly affect the price of a security. This effect is only applied on turns 1-4. 
+  * Calculation of a securities price based on input from Phase 3 and the wild card factor.
 
 ### Buy & Sell Securities ###
-* Each players choice from Phases 1 and 2 are now in effect. 
-* Each player MUST sell or buy a certain amount (Phase 2 Input) of securities(Phase 1 Input).
-  * If a player cannot afford to buy a certain amount of securities, they MUST sell off some of their securities at half price to afford it.
-  * If a player cannot afford to buy a certain amount of securities after they sell off their securities, they are eliminated from the game. 
+  * Each players choice from Phases 1 and 2 are now in effect. 
+  * Each player MUST sell or buy a certain amount (Phase 2 Input) of securities(Phase 1 Input).
+    * If a player cannot afford to buy a certain amount of securities, they MUST sell off some of their securities at half price to afford it.
+    * If a player cannot afford to buy a certain amount of securities after they sell off their securities, they are eliminated from the game. 
 
 ### Choose a lobbyist ### 
 * The player with the most money becomes the lobbyist. They get to cast an extra decision in Phase 3.
