@@ -1,4 +1,4 @@
-### Creating a MySQL Instance ###
+### Running a MySQL Instance ###
 `docker run --name test -e MYSQL_ROOT_PASSWORD=password -p 3306:3306 -d mysql:8.0`
 
 ### Open bash for docker instance ###
